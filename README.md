@@ -1,26 +1,33 @@
-# Mark Ophir (`Alkimik9000`)
+# Mark Ophir
 
-**AI Systems & Automation Engineer · Linux / macOS / Android Tooling · Full-Stack Python & TypeScript**
+**B2B SaaS Customer Success, Client Onboarding & Technical Operations | Practical Python, SQL & API Workflow Automation**
 
-I build practical, user-facing AI and automation software — from **local GPU-accelerated speech engines** and **multi-agent Android controllers** to **macOS/Google sync bridges** and **reversible AI file systems**.
+Netanya / Tel Aviv District, Israel | Hebrew (Native), English (Business Fluent), Russian (Fluent) | [LinkedIn](https://www.linkedin.com/in/mark-ophir-customer-success/)
+
+I bridge commercial B2B SaaS clients, CRM and telephony systems, and R&D teams. Alongside 6+ years leading European B2B SaaS onboarding, Microsoft Dynamics and Zendesk specifications, VoIP/SIP technical support, and hands-on store operations management (Jorno Bakery, 2023-2026), I build reliable, test-verified automation tools in Python, FastAPI, SQL, and Bash.
 
 ---
 
-### Featured Projects
+### Selected Projects
 
-| Project | Stack | What It Does |
+| Project | Focus & Stack | Verified Scope |
 | --- | --- | --- |
-| [**FluidWhisper**](https://github.com/Alkimik9000/FluidWhisper) | `Python 3.12` · `CUDA 12` · `PySide6` · `whisper.cpp` | Low-latency Linux voice dictation running `whisper-large-v3-turbo` in warm GPU VRAM + pluggable cloud STT & LLM cleanup providers |
-| [**pixel-tasker-agent**](https://github.com/Alkimik9000/pixel-tasker-agent) | `Python` · `Google ADK` · `Gemini API` · `ADB / scrcpy` | Multi-agent vision & navigation system that automates Tasker workflows on Pixel 8 Pro |
-| [**things3-google-tasks-sync**](https://github.com/Alkimik9000/things3-google-tasks-sync) | `Python` · `React / TypeScript` · `macOS` · `Google Tasks API` | Safe, preview-first Things 3 ↔ Google Tasks mirror with a local web control center & Dock/menu-bar app |
-| [**gpt-file-organizer**](https://github.com/Alkimik9000/gpt-file-organizer) | `Python` · `Flask` · `OpenAI API` · `OCR` | Content-aware AI file organizer (PDF/DOCX/OCR) with live web UI and reversible state snapshots |
-| [**linux-mint-maintenance-suite**](https://github.com/Alkimik9000/linux-mint-maintenance-suite) | `Bash` · `Linux` · `Timeshift` | 21-chapter safety-first system maintenance & disk-reclaim suite with dry-run mode and narrated reports |
-| [**api-start-express-ts**](https://github.com/Alkimik9000/api-start-express-ts) | `TypeScript` · `Node.js` · `Express` · `Jest` | Typed RESTful API starter with automated Jest endpoint verification |
+| [**monday-ai-triage-engine**](https://github.com/Alkimik9000/monday-ai-triage-engine) | `Python 3.12` · `FastAPI` · `monday.com GraphQL v2` · `Hebrew RTL` | Bilingual inbound lead, WhatsApp, and missed-call triage engine with loop-safe webhooks, strict pricing guardrails, **38 passing tests**, and **20/20 Golden Eval** safety checks. |
+| [**things3-google-tasks-sync**](https://github.com/Alkimik9000/things3-google-tasks-sync) | `Python` · `React / TypeScript` · `Google Tasks API` · `macOS` | Local-first, preview-before-apply sync bridge and web control center with macOS Keychain OAuth, **228 automated tests**, and **7 GitHub stars**. |
+| [**jorno-checklists**](https://github.com/Alkimik9000/jorno-checklists) | `HTML5` · `CSS3` · `Hebrew RTL` · `Mobile SOP` | Role-based mobile web SOP checklist portal built and rolled out at Jorno Bakery for 20+ staff across opening, baking station, Tabit POS, and Shift Manager workflows. |
+| [**linux-mint-maintenance-suite**](https://github.com/Alkimik9000/linux-mint-maintenance-suite) | `Python 3.12 (stdlib)` · `Bash` · `Linux` · `Timeshift` | 21-chapter safety-first Linux maintenance and disk-reclaim suite with dry-run previews, Timeshift checkpoints, plain-English reports, and **51 unit tests**. |
+| [**gpt-file-organizer**](https://github.com/Alkimik9000/gpt-file-organizer) | `Python` · `Flask` · `OpenAI API` · `PDF / DOCX / OCR` | Content-aware document organizer with live web UI and 1-click reversible state snapshots. |
 
 ---
 
-### Core Focus Areas
+### Core Operating Areas
 
-- **AI Engine Operations:** Local CUDA inference (`whisper.cpp`, `llama.cpp`), multi-provider API routing (OpenAI, Anthropic, Google Gemini, Groq, Deepgram, OpenRouter, Ollama), and Google ADK agentic pipelines.
-- **Desktop & OS Automation:** Linux X11/Wayland input & clipboard automation, macOS AppleScript/URL-scheme & Keychain integration, Android ADB/scrcpy UI driving.
-- **Product-Minded Engineering:** Safety gates (dry-runs, reversible snapshots, preview-before-apply), clean UIs, and transparent observability.
+- **B2B SaaS Onboarding & Customer Success:** Discovery and requirements scoping, custom CRM/Zendesk configuration specs, kickoff-to-go-live playbooks, client training, and cross-functional R&D escalation.
+- **CRM, Support & Telephony Operations:** Microsoft Dynamics, Zendesk, HubSpot, monday.com, VoIP/SIP call-center troubleshooting (VoiceSpin, CommPeak), Tabit POS, and Fortinet network security fundamentals.
+- **Deterministic Automation & AI Workflows:** Python CLI tooling, FastAPI webhooks, SQL data validation, Linux/Ubuntu system operations, structured Markdown knowledge pipelines, and multi-provider LLM routing with safety checks.
+
+---
+
+### Connect
+
+- **LinkedIn:** [linkedin.com/in/mark-ophir-customer-success](https://www.linkedin.com/in/mark-ophir-customer-success/)
